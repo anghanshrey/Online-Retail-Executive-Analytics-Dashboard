@@ -10,7 +10,6 @@ An end-to-end **Executive Analytics & Customer Behavior Dashboard** built in Mic
 ---
 
 ## 🖼️ Dashboard Preview
-> *Tip: Upload a high-resolution PNG screenshot of your dashboard to your repo as `dashboard_preview.png` so it displays automatically here.*
 
 ![Online Retail Executive Analytics Dashboard](dashboard_preview.png)
 
@@ -37,6 +36,7 @@ Raw retail transaction logs required extensive preprocessing before modeling:
 ---
 
 ## 🧮 Key DAX Measures & Logic
+
 ```dax
 Total Revenue = SUM('OnlineRetail'[Total Sales])
 
@@ -46,6 +46,7 @@ Unique Customers = DISTINCTCOUNT('OnlineRetail'[CustomerID])
 
 Avg Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
 ```
+
 * **Customer Segmentation:** Categorized customers into **Occasional (`65.12%`)**, **Frequent (`28.63%`)**, and **Wholesale (`6.25%`)** tiers based on order frequency and total spend.
 * **Dynamic Peak Hour Highlighting:** Applied conditional formatting via DAX to highlight peak sales hours (**10:00 AM – 3:00 PM**).
 
@@ -55,21 +56,22 @@ Avg Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
 * **Market Concentration:** The **United Kingdom** generates the overwhelming majority of total revenue, followed by the **Netherlands**, **EIRE (Ireland)**, **Germany**, and **France**.
 * **Top-Performing Products:** *Paper Craft, Little Birdie* (`$168K`) and *Regency Cakestand 3 Tier* (`$123K`) lead product revenue.
 * **Seasonal Peak:** Sales surge significantly in **October and November**, driven by pre-holiday retail demand.
-* **Peak Shopping Window:** Customer purchasing activity peaks consistently between **10:00 AM and 3:00 PM**, making it the optimal window for promotional campaigns and server/inventory readiness.
+* **Peak Shopping Window:** Customer purchasing activity peaks consistently between **10:00 AM and 3:00 PM**, making it the optimal window for promotional campaigns and inventory readiness.
 * **Revenue Drivers:** While **Occasional** buyers make up `65.12%` of the customer base, **Frequent (`28.63%`)** and **Wholesale (`6.25%`)** segments drive high repeat volume and bulk order value.
 
 ---
 
 ## 📂 Repository Structure
-* `salesratail.pbix` – Complete Power BI Desktop report file with data model, DAX measures, and custom theme.
-* `OnlineRetail.csv` – Raw retail transaction dataset.
-* `salesratail.pdf` – Exported static PDF version of the executive dashboard.
+* `Online Retail Dashborad/sales_retail.pbix` – Complete Power BI Desktop report file with data model, DAX measures, and custom theme.
+* `Online Retail Dashborad/sales_retail.pdf` – Exported static PDF version of the executive dashboard.
+* `OnlineRetail.zip` – Compressed raw retail transaction dataset (`OnlineRetail.csv`).
+* `dashboard_preview.png` – High-resolution preview image of the final dashboard.
 * `README.md` – Project documentation and analytical summary.
 
 ---
 
 ## 🚀 How to Use
-1. Download `salesratail.pbix` from this repository.
+1. Download `sales_retail.pbix` from the `Online Retail Dashborad` folder.
 2. Open it using **Microsoft Power BI Desktop**.
 3. Use the top-right interactive slicers (**Year/Month**, **Country**, and **Product Category**) to filter KPIs and visuals dynamically.
 
@@ -78,4 +80,5 @@ Avg Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
 ### 👤 Author
 **Shrey Anghan**  
 *Data Analyst | Python & SQL Developer | Power BI*  
+🔗 GitHub: [@anghanshrey](https://github.com)
 📫 Connect with me on [LinkedIn](https://linkedin.com)
