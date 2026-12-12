@@ -11,7 +11,8 @@ An end-to-end **Executive Analytics & Customer Behavior Dashboard** built in Mic
 
 ## 🖼️ Dashboard Preview
 
-![Online Retail Executive Analytics Dashboard](dashboard_preview.png)
+<img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/29ff1bbb-9ba8-4bb1-a826-c7ca8e9ba1f7" />
+
 
 ---
 
